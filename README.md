@@ -23,9 +23,9 @@ Network Engineering and Security graduate focused on Active Directory, networkin
 ## Skills
 
 **Offensive** — Active Directory exploitation, privilege escalation, adversary tradecraft, OWASP Top 10  
+**Defensive** — SIEM/EDR concepts, Splunk, Elastic Stack  
 **Languages** — C++, Python, PowerShell, Bash  
 **Tools** — Mimikatz, BloodHound, Burp Suite, Metasploit, Nmap, Wireshark  
-**Defensive** — SIEM/EDR concepts, Splunk, Elastic Stack  
 
 ---
 
