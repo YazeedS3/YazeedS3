@@ -6,6 +6,13 @@ Network Engineering and Security graduate focused on Active Directory, networkin
 
 ## What I'm Working On
 
+**Active Directory Administration Lab** — Building a virtualized enterprise environment on VirtualBox:
+
+- Windows Server as Domain Controller with a Windows client joined to the domain
+- Configuring AD DS, DNS, OUs, user accounts, and security groups
+- Implementing Group Policy (GPO): password policy and drive mapping
+- Documenting each step with screenshots and notes
+
 **C2 Framework** — End-to-end command & control system:
 - Zero-CRT C++ agent with custom memory management and TLV-framed, AES-GCM encrypted protocol over HTTP/HTTPS
 - Python FastAPI server (clean architecture, DDD) with mTLS and async session management
