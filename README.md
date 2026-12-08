@@ -1,6 +1,6 @@
 # Yazeed Salahat
 
-Security researcher focused on offensive tooling and adversary simulation. Currently building a custom C2 framework from the ground up — C++ agent, Python backend, custom protocol.
+Network Engineering and Security graduate focused on Active Directory, networking, and security operations.
 
 ---
 
