@@ -1,6 +1,6 @@
 # Yazeed Salahat
 
-Network Engineering and Security graduate focused on Active Directory, networking, and security operations.
+Network Engineering and Security focused on Active Directory, networking, and security operations.
 
 ---
 
